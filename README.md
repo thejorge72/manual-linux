@@ -28,3 +28,16 @@ Para reiniciar un servicio:
 ```bash
 sudo systemctl restart nombre-servicio
 ```
+## Gestión de usuarios
+
+Para mostrar el usuario actual:
+
+```bash
+whoami
+```
+
+Para mostrar información del usuario y sus grupos:
+
+```bash
+id
+```
