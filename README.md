@@ -6,4 +6,13 @@ sobre administración de sistemas Linux.
 - Permisos
 - Redes
 - Servicios 
+## Comandos útiles
+Para consultar la configuración de red:
+```bash
+ip addr
+```
+Para comprobar la conectividad:
+```bash
+ping 8.8.8.8
+```
 
